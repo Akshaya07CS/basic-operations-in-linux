@@ -1,0 +1,72 @@
+## Date & System Info
+1.date
+Sat Feb 21 15:12:43 IST 2026
+
+2.who
+(list of logged-in users with terminals and IPs)
+
+## Basic Commands
+3.echo linux administration
+linux administration
+
+4.ls
+clear  lin1.txt  lin2.txt  lin3.txt  lin4.txt  lin5.txt  lin6.txt  linux.prn  linux2.prn
+
+5.mkdir lin7
+6.cd lin7
+cd ..
+7.rmdir lin7
+
+8.cp lin1.txt lin2.txt
+9.cat lin2.txt
+linux administration
+
+11.mv lin3.txt lin4.txt
+cat lin4.txt
+shell programming
+
+13.rm lin1.txt
+
+14.cal 2023
+(calendar output for 2023)
+
+15.pwd
+/run/media/root/Data/student/cse/ug/be2025/c/25bcs128/linux
+
+16.file lin4.txt
+lin4.txt: ASCII text
+
+17.wc lin2.txt
+1  2 21 lin2.txt
+
+18.ls | wc
+7  7  63
+
+19.grep administration lin2.txt
+linux administration
+
+20.bc
+2+7 → 9
+10-6 → 4
+
+## File Permissions
+21.ls -l
+(total listing with file sizes)
+
+22.chmod u+x lin2.txt
+ls -l
+lin2.txt now executable
+
+chmod u-x lin2.txt
+ls -l
+lin2.txt reverted to non-executable
+
+## File Viewing
+23.head -1 lin2.txt
+linux administration
+
+24.tail -1 lin4.txt
+shell programming
+
+25.cut -d " " -f1 lin4.txt
+shell
